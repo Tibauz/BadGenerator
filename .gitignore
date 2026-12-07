@@ -1,0 +1,15 @@
+# Projets en cours (peuvent contenir noms, téléphones et photos des participants)
+*.badge
+*.badgen
+
+# Python
+__pycache__/
+*.pyc
+
+# Fichiers système
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Fichiers temporaires d'Excel
+~$*
